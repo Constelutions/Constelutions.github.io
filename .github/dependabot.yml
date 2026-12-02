@@ -6,3 +6,18 @@ updates:
     directory: /src/site
     schedule:
       interval: weekly
+
+  # Dependabot detects pnpm from pnpm-lock.yaml under the npm ecosystem. One
+  # grouped PR per week keeps the Astro toolchain's many small bumps together;
+  # majors are left out of the group so one breaking release can't block it.
+  - package-ecosystem: npm
+    directory: /src/site
+    schedule:
+      interval: weekly
+    groups:
+      npm-dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
