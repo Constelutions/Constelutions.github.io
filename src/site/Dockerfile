@@ -37,7 +37,7 @@ RUN apk add --no-cache brotli \
 # nginx binary is built upstream by nginx, Inc., not by Alpine, so its version
 # rarely matches whatever build Alpine's own module package was compiled
 # against (this mismatch fails at startup with a version-check error).
-FROM alpine:3.24@sha256:be2656061b536c1883c4034790e21d0a09c5aaaf51968b89368a3c0371ea2c9a
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 # nginx-mod-http-headers-more lets us clear the "Server" response header
 # entirely (server_tokens off only hides the version number, not the
